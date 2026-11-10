@@ -2,6 +2,8 @@ import urllib.request
 import time
 import os
 
+import utils.transport
+import utils.session
 planet_urls = {
     "mercury.jpg": "https://nssdc.gsfc.nasa.gov/planetary/image/mercury_messenger.jpg",
     "venus.jpg": "https://nssdc.gsfc.nasa.gov/planetary/image/venus.jpg",
